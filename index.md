@@ -1,6 +1,7 @@
 ---
 title: 首页
 layout: home
+list_title: 文章
 ---
 
 # 你好，我是 lu1sha
